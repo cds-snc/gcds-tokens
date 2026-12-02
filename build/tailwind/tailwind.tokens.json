@@ -5821,6 +5821,106 @@
             "type": "spacing"
           }
         }
+      },
+      "truncated": {
+        "decoration": {
+          "thickness": {
+            "value": "0.0625rem",
+            "type": "borderWidth"
+          }
+        },
+        "underline": {
+          "offset": {
+            "value": "0.15em",
+            "type": "spacing"
+          }
+        }
+      },
+      "focus": {
+        "background": {
+          "value": "#1354ec",
+          "type": "color"
+        },
+        "box-shadow": {
+          "value": "0 0 0 0.125rem #ffffff",
+          "type": "color"
+        },
+        "dot": {
+          "value": "#ffffff",
+          "type": "color"
+        },
+        "outline": {
+          "width": {
+            "value": "0.25rem",
+            "type": "other"
+          }
+        },
+        "outline-offset": {
+          "value": "0.125rem",
+          "type": "spacing"
+        },
+        "text": {
+          "value": "#ffffff",
+          "type": "color"
+        }
+      },
+      "tooltip": {
+        "arrow": {
+          "height": {
+            "value": "0.5rem",
+            "type": "sizing"
+          },
+          "width": {
+            "value": "1rem",
+            "type": "sizing"
+          }
+        },
+        "background": {
+          "value": "#333333",
+          "type": "color"
+        },
+        "border": {
+          "radius": {
+            "value": "0.25rem",
+            "type": "borderRadius"
+          }
+        },
+        "font": {
+          "desktop": {
+            "value": {
+              "fontFamily": "'Noto Sans', sans-serif",
+              "fontWeight": "400",
+              "lineHeight": "155%",
+              "fontSize": "1.125rem"
+            },
+            "type": "typography"
+          },
+          "mobile": {
+            "value": {
+              "fontFamily": "'Noto Sans', sans-serif",
+              "fontWeight": "400",
+              "lineHeight": "150%",
+              "fontSize": "1rem"
+            },
+            "type": "typography"
+          }
+        },
+        "maxWidth": {
+          "value": "18.125rem",
+          "type": "sizing"
+        },
+        "offset": {
+          "value": "0.5rem",
+          "type": "spacing"
+        },
+        "padding": {
+          "value": "0.125rem 0.625rem",
+          "type": "spacing"
+        },
+        "text": {
+          "value": "#ffffff",
+          "type": "color"
+        }
       }
     },
     "textarea": {

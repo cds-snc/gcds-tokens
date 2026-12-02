@@ -1709,6 +1709,34 @@ export const GcdsTagGapRegularDesktop = "0.375rem";
 export const GcdsTagGapRegularMobile = "0.375rem";
 export const GcdsTagGapSmallDesktop = "0.375rem";
 export const GcdsTagGapSmallMobile = "0.25rem";
+export const GcdsTagTruncatedDecorationThickness = "0.0625rem";
+export const GcdsTagTruncatedUnderlineOffset = "0.15em";
+export const GcdsTagFocusBackground = "#1354ec";
+export const GcdsTagFocusBoxShadow = "0 0 0 0.125rem #ffffff";
+export const GcdsTagFocusDot = "#ffffff";
+export const GcdsTagFocusOutlineWidth = "0.25rem";
+export const GcdsTagFocusOutlineOffset = "0.125rem";
+export const GcdsTagFocusText = "#ffffff";
+export const GcdsTagTooltipArrowHeight = "0.5rem";
+export const GcdsTagTooltipArrowWidth = "1rem";
+export const GcdsTagTooltipBackground = "#333333";
+export const GcdsTagTooltipBorderRadius = "0.25rem";
+export const GcdsTagTooltipFontDesktop = {
+  fontFamily: "'Noto Sans', sans-serif",
+  fontWeight: "400",
+  lineHeight: "155%",
+  fontSize: "1.125rem",
+};
+export const GcdsTagTooltipFontMobile = {
+  fontFamily: "'Noto Sans', sans-serif",
+  fontWeight: "400",
+  lineHeight: "150%",
+  fontSize: "1rem",
+};
+export const GcdsTagTooltipMaxWidth = "18.125rem";
+export const GcdsTagTooltipOffset = "0.5rem";
+export const GcdsTagTooltipPadding = "0.125rem 0.625rem";
+export const GcdsTagTooltipText = "#ffffff";
 export const GcdsTextareaBorderRadius = "0.125rem";
 export const GcdsTextareaBorderWidth = "0.125rem";
 export const GcdsTextareaDangerBorder = "#b3192e";
