@@ -5825,7 +5825,7 @@
       "truncated": {
         "decoration": {
           "thickness": {
-            "value": "0.0625rem",
+            "value": "0.125rem",
             "type": "borderWidth"
           }
         },
