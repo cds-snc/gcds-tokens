@@ -2,6 +2,18 @@
 
 # Changelog
 
+## [1.7.0](https://github.com/cds-snc/gcds-tokens/compare/@gcds-core/tokens-v1.6.0...@gcds-core/tokens-v1.7.0) (2026-12-08)
+
+
+### :rocket: New Features
+
+* add new component tokens for the tag component ([#560](https://github.com/cds-snc/gcds-tokens/issues/560)) ([4be8909](https://github.com/cds-snc/gcds-tokens/commit/4be8909150610827774964b1402048f6f85ce692))
+
+
+### :warning: Deprecation Notice
+
+* **gcds-footer:** old footer signature tokens ([#561](https://github.com/cds-snc/gcds-tokens/issues/561)) ([0449b17](https://github.com/cds-snc/gcds-tokens/commit/0449b1744d12bf83a78583da77d46441e4efbb98))
+
 ## [1.6.0](https://github.com/cds-snc/gcds-tokens/compare/@gcds-core/tokens-v1.5.0...@gcds-core/tokens-v1.6.0)
 
 Released on: 2026-08-10
