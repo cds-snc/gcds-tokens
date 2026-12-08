@@ -7,7 +7,7 @@
 
 ### :rocket: New Features
 
-* add new component tokens for the tag component ([#560](https://github.com/cds-snc/gcds-tokens/issues/560)) ([4be8909](https://github.com/cds-snc/gcds-tokens/commit/4be8909150610827774964b1402048f6f85ce692))
+* **gcds-tag:** Add component tokens for the new tag component ([#560](https://github.com/cds-snc/gcds-tokens/issues/560)) ([4be8909](https://github.com/cds-snc/gcds-tokens/commit/4be8909150610827774964b1402048f6f85ce692))
 
 
 ### :warning: Deprecation Notice
