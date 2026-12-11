@@ -825,6 +825,56 @@ export const GcdsDetailsSummaryArrowLeft = "0.375rem";
 export const GcdsDetailsSummaryArrowTop = "0.875rem";
 export const GcdsDetailsSummaryPadding = "0.375rem 0.375rem 0.375rem 2.5rem";
 export const GcdsDetailsSummaryUnderlineOffset = "0.05em";
+export const GcdsDialogBackdrop = "#00000073";
+export const GcdsDialogBackgroundColor = "#ffffff";
+export const GcdsDialogBodyFontDesktop = {
+  fontFamily: "'Noto Sans', sans-serif",
+  fontWeight: "400",
+  lineHeight: "160%",
+  fontSize: "1.25rem",
+};
+export const GcdsDialogBodyFontMobile = {
+  fontFamily: "'Noto Sans', sans-serif",
+  fontWeight: "400",
+  lineHeight: "155%",
+  fontSize: "1.125rem",
+};
+export const GcdsDialogBodyFocusOutline = "0.25rem solid #1354ec";
+export const GcdsDialogBodyFocusOutlineOffset = "-0.25rem";
+export const GcdsDialogBodyEndSpacingDesktop = "1rem";
+export const GcdsDialogBodyEndSpacingMobile = "0.625rem";
+export const GcdsDialogBodyPaddingDesktop = "1rem 1.5rem 0";
+export const GcdsDialogBodyPaddingMobile = "0.625rem 1rem 0";
+export const GcdsDialogBorderRadius = "1rem";
+export const GcdsDialogCloseActiveBackground = "#000000";
+export const GcdsDialogCloseActiveText = "#ffffff";
+export const GcdsDialogCloseBorder = "0.0625rem solid transparent";
+export const GcdsDialogCloseBorderRadius = "0.5rem";
+export const GcdsDialogCloseFocusBackground = "#1354ec";
+export const GcdsDialogCloseFocusBoxShadow = "0 0 0 0.125rem #ffffff";
+export const GcdsDialogCloseFocusOutline = "0.25rem solid #1354ec";
+export const GcdsDialogCloseFocusOutlineOffset = "0.125rem";
+export const GcdsDialogCloseFocusText = "#ffffff";
+export const GcdsDialogCloseHoverBackground = "#d6e4f5";
+export const GcdsDialogCloseHoverText = "#26374a";
+export const GcdsDialogCloseSize = "2.1875rem";
+export const GcdsDialogCloseText = "#333333";
+export const GcdsDialogFooterBoxShadow =
+  "0 0 0.5rem 0.125rem rgba(0, 0, 0, 0.1)";
+export const GcdsDialogFooterGapDesktop = "1rem";
+export const GcdsDialogFooterGapMobile = "0.875rem";
+export const GcdsDialogFooterPaddingDesktop = "1.5rem";
+export const GcdsDialogFooterPaddingMobile = "1rem";
+export const GcdsDialogHeaderGapDesktop = "0.5rem";
+export const GcdsDialogHeaderGapMobile = "0.75rem";
+export const GcdsDialogHeaderPaddingDesktop = "1.5rem 1.5rem 0";
+export const GcdsDialogHeaderPaddingMobile = "1rem 1rem 0";
+export const GcdsDialogMaxHeight = "85vh";
+export const GcdsDialogText = "#333333";
+export const GcdsDialogViewportMargin = "1rem";
+export const GcdsDialogWidthSm = "30rem";
+export const GcdsDialogWidthMd = "48rem";
+export const GcdsDialogWidthLg = "62rem";
 export const GcdsErrorMessageTextColor = "#b3192e";
 export const GcdsErrorSummaryBorderColor = "#b3192e";
 export const GcdsErrorSummaryBorderWidth = "0.375rem";
