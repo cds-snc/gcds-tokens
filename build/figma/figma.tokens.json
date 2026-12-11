@@ -2678,6 +2678,206 @@
         }
       }
     },
+    "dialog": {
+      "backdrop": {
+        "value": "#00000073",
+        "type": "color"
+      },
+      "backgroundColor": {
+        "value": "#ffffff",
+        "type": "color"
+      },
+      "body": {
+        "font": {
+          "desktop": {
+            "value": {
+              "fontFamily": "'Noto Sans', sans-serif",
+              "fontWeight": "400",
+              "lineHeight": "160%",
+              "fontSize": "1.25rem"
+            },
+            "type": "typography"
+          },
+          "mobile": {
+            "value": {
+              "fontFamily": "'Noto Sans', sans-serif",
+              "fontWeight": "400",
+              "lineHeight": "155%",
+              "fontSize": "1.125rem"
+            },
+            "type": "typography"
+          }
+        },
+        "focus": {
+          "outline": {
+            "value": "0.25rem solid #1354ec",
+            "type": "other"
+          },
+          "outlineOffset": {
+            "value": "-0.25rem",
+            "type": "other"
+          }
+        },
+        "endSpacing": {
+          "desktop": {
+            "value": "1rem",
+            "type": "spacing"
+          },
+          "mobile": {
+            "value": "0.625rem",
+            "type": "spacing"
+          }
+        },
+        "padding": {
+          "desktop": {
+            "value": "1rem 1.5rem 0",
+            "type": "spacing"
+          },
+          "mobile": {
+            "value": "0.625rem 1rem 0",
+            "type": "spacing"
+          }
+        }
+      },
+      "borderRadius": {
+        "value": "1rem",
+        "type": "borderRadius"
+      },
+      "close": {
+        "active": {
+          "background": {
+            "value": "#000000",
+            "type": "color"
+          },
+          "text": {
+            "value": "#ffffff",
+            "type": "color"
+          }
+        },
+        "border": {
+          "value": "0.0625rem solid transparent",
+          "type": "border"
+        },
+        "borderRadius": {
+          "value": "0.5rem",
+          "type": "borderRadius"
+        },
+        "focus": {
+          "background": {
+            "value": "#1354ec",
+            "type": "color"
+          },
+          "boxShadow": {
+            "value": "0 0 0 0.125rem #ffffff",
+            "type": "other"
+          },
+          "outline": {
+            "value": "0.25rem solid #1354ec",
+            "type": "other"
+          },
+          "outlineOffset": {
+            "value": "0.125rem",
+            "type": "other"
+          },
+          "text": {
+            "value": "#ffffff",
+            "type": "color"
+          }
+        },
+        "hover": {
+          "background": {
+            "value": "#d6e4f5",
+            "type": "color"
+          },
+          "text": {
+            "value": "#26374a",
+            "type": "color"
+          }
+        },
+        "size": {
+          "value": "2.1875rem",
+          "type": "sizing"
+        },
+        "text": {
+          "value": "#333333",
+          "type": "color"
+        }
+      },
+      "footer": {
+        "boxShadow": {
+          "value": "0 0 0.5rem 0.125rem rgba(0, 0, 0, 0.1)",
+          "type": "boxShadow"
+        },
+        "gap": {
+          "desktop": {
+            "value": "1rem",
+            "type": "spacing"
+          },
+          "mobile": {
+            "value": "0.875rem",
+            "type": "spacing"
+          }
+        },
+        "padding": {
+          "desktop": {
+            "value": "1.5rem",
+            "type": "spacing"
+          },
+          "mobile": {
+            "value": "1rem",
+            "type": "spacing"
+          }
+        }
+      },
+      "header": {
+        "gap": {
+          "desktop": {
+            "value": "0.5rem",
+            "type": "spacing"
+          },
+          "mobile": {
+            "value": "0.75rem",
+            "type": "spacing"
+          }
+        },
+        "padding": {
+          "desktop": {
+            "value": "1.5rem 1.5rem 0",
+            "type": "spacing"
+          },
+          "mobile": {
+            "value": "1rem 1rem 0",
+            "type": "spacing"
+          }
+        }
+      },
+      "maxHeight": {
+        "value": "85vh",
+        "type": "sizing"
+      },
+      "text": {
+        "value": "#333333",
+        "type": "color"
+      },
+      "viewportMargin": {
+        "value": "1rem",
+        "type": "spacing"
+      },
+      "width": {
+        "sm": {
+          "value": "30rem",
+          "type": "sizing"
+        },
+        "md": {
+          "value": "48rem",
+          "type": "sizing"
+        },
+        "lg": {
+          "value": "62rem",
+          "type": "sizing"
+        }
+      }
+    },
     "error-message": {
       "text": {
         "color": {
