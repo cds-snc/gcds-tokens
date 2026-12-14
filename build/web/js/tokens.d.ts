@@ -898,8 +898,6 @@ export const GcdsDialogBodyFontMobile: {
   lineHeight: string;
   fontSize: string;
 };
-export const GcdsDialogBodyFocusOutline: string;
-export const GcdsDialogBodyFocusOutlineOffset: string;
 export const GcdsDialogBodyEndSpacingDesktop: string;
 export const GcdsDialogBodyEndSpacingMobile: string;
 export const GcdsDialogBodyPaddingDesktop: string;
@@ -923,6 +921,18 @@ export const GcdsDialogFooterGapDesktop: string;
 export const GcdsDialogFooterGapMobile: string;
 export const GcdsDialogFooterPaddingDesktop: string;
 export const GcdsDialogFooterPaddingMobile: string;
+export const GcdsDialogHeadingFontDesktop: {
+  fontFamily: string;
+  fontWeight: string;
+  lineHeight: string;
+  fontSize: string;
+};
+export const GcdsDialogHeadingFontMobile: {
+  fontFamily: string;
+  fontWeight: string;
+  lineHeight: string;
+  fontSize: string;
+};
 export const GcdsDialogHeaderGapDesktop: string;
 export const GcdsDialogHeaderGapMobile: string;
 export const GcdsDialogHeaderPaddingDesktop: string;

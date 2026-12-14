@@ -281,8 +281,6 @@
   --gcds-dialog-background-color: #ffffff;
   --gcds-dialog-body-font-desktop: 400 1.25rem/160% 'Noto Sans', sans-serif;
   --gcds-dialog-body-font-mobile: 400 1.125rem/155% 'Noto Sans', sans-serif;
-  --gcds-dialog-body-focus-outline: 0.25rem solid #1354ec;
-  --gcds-dialog-body-focus-outline-offset: -0.25rem;
   --gcds-dialog-body-end-spacing-desktop: 1rem;
   --gcds-dialog-body-end-spacing-mobile: 0.625rem;
   --gcds-dialog-body-padding-desktop: 1rem 1.5rem 0;
@@ -306,6 +304,8 @@
   --gcds-dialog-footer-gap-mobile: 0.875rem;
   --gcds-dialog-footer-padding-desktop: 1.5rem;
   --gcds-dialog-footer-padding-mobile: 1rem;
+  --gcds-dialog-heading-font-desktop: 700 1.8125rem/137% 'Lato', sans-serif;
+  --gcds-dialog-heading-font-mobile: 700 1.625rem/123% 'Lato', sans-serif;
   --gcds-dialog-header-gap-desktop: 0.5rem;
   --gcds-dialog-header-gap-mobile: 0.75rem;
   --gcds-dialog-header-padding-desktop: 1.5rem 1.5rem 0;

@@ -839,8 +839,6 @@ export const GcdsDialogBodyFontMobile = {
   lineHeight: "155%",
   fontSize: "1.125rem",
 };
-export const GcdsDialogBodyFocusOutline = "0.25rem solid #1354ec";
-export const GcdsDialogBodyFocusOutlineOffset = "-0.25rem";
 export const GcdsDialogBodyEndSpacingDesktop = "1rem";
 export const GcdsDialogBodyEndSpacingMobile = "0.625rem";
 export const GcdsDialogBodyPaddingDesktop = "1rem 1.5rem 0";
@@ -865,6 +863,18 @@ export const GcdsDialogFooterGapDesktop = "1rem";
 export const GcdsDialogFooterGapMobile = "0.875rem";
 export const GcdsDialogFooterPaddingDesktop = "1.5rem";
 export const GcdsDialogFooterPaddingMobile = "1rem";
+export const GcdsDialogHeadingFontDesktop = {
+  fontFamily: "'Lato', sans-serif",
+  fontWeight: "700",
+  lineHeight: "137%",
+  fontSize: "1.8125rem",
+};
+export const GcdsDialogHeadingFontMobile = {
+  fontFamily: "'Lato', sans-serif",
+  fontWeight: "700",
+  lineHeight: "123%",
+  fontSize: "1.625rem",
+};
 export const GcdsDialogHeaderGapDesktop = "0.5rem";
 export const GcdsDialogHeaderGapMobile = "0.75rem";
 export const GcdsDialogHeaderPaddingDesktop = "1.5rem 1.5rem 0";

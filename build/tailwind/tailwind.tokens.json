@@ -2708,16 +2708,6 @@
             "type": "typography"
           }
         },
-        "focus": {
-          "outline": {
-            "value": "0.25rem solid #1354ec",
-            "type": "other"
-          },
-          "outlineOffset": {
-            "value": "-0.25rem",
-            "type": "other"
-          }
-        },
         "endSpacing": {
           "desktop": {
             "value": "1rem",
@@ -2826,6 +2816,28 @@
           "mobile": {
             "value": "1rem",
             "type": "spacing"
+          }
+        }
+      },
+      "heading": {
+        "font": {
+          "desktop": {
+            "value": {
+              "fontFamily": "'Lato', sans-serif",
+              "fontWeight": "700",
+              "lineHeight": "137%",
+              "fontSize": "1.8125rem"
+            },
+            "type": "typography"
+          },
+          "mobile": {
+            "value": {
+              "fontFamily": "'Lato', sans-serif",
+              "fontWeight": "700",
+              "lineHeight": "123%",
+              "fontSize": "1.625rem"
+            },
+            "type": "typography"
           }
         }
       },
