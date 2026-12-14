@@ -1,6 +1,6 @@
 {
   "name": "@gcds-core/tokens",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "author": "Government of Canada | Gouvernement du Canada",
   "description": "GC Design System Tokens",
   "homepage": "https://design-system.canada.ca/",
@@ -24,7 +24,7 @@
     "url": "https://github.com/cds-snc/gcds-tokens/issues"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "style-dictionary": "4.4.0"
   },
   "license": "MIT"
