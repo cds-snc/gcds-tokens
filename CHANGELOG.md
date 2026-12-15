@@ -2,7 +2,9 @@
 
 # Changelog
 
-## [1.8.0](https://github.com/cds-snc/gcds-tokens/compare/@gcds-core/tokens-v1.7.0...@gcds-core/tokens-v1.8.0) (2026-12-15)
+## [1.8.0](https://github.com/cds-snc/gcds-tokens/compare/@gcds-core/tokens-v1.7.0...@gcds-core/tokens-v1.8.0)
+
+Released on: 2026-12-15
 
 
 ### :rocket: New Features
