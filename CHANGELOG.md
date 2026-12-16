@@ -2,6 +2,15 @@
 
 # Changelog
 
+## [1.8.0](https://github.com/cds-snc/gcds-tokens/compare/@gcds-core/tokens-v1.7.0...@gcds-core/tokens-v1.8.0)
+
+Released on: 2026-12-15
+
+
+### :rocket: New Features
+
+* **gcds-dialog:** Add new dialog component tokens ([#565](https://github.com/cds-snc/gcds-tokens/issues/565)) ([00a026b](https://github.com/cds-snc/gcds-tokens/commit/00a026b54b7b7b1f83305684e21bd51e1396578e))
+
 ## [1.7.0](https://github.com/cds-snc/gcds-tokens/compare/@gcds-core/tokens-v1.6.0...@gcds-core/tokens-v1.7.0)
 
 Released on: 2026-12-08
