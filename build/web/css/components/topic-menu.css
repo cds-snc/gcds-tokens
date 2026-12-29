@@ -70,3 +70,36 @@
   --gcds-topic-menu-topiclist-text: #000000;
   --gcds-topic-menu-topiclist-width: calc(100% - 22.5rem);
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-topic-menu-button-background: #a0c4ee;
+  --gcds-topic-menu-button-border: #a0c4ee;
+  --gcds-topic-menu-button-home-background: #1a1a1a;
+  --gcds-topic-menu-button-home-border-color: #1a1a1a;
+  --gcds-topic-menu-button-home-text: #adcaeb;
+  --gcds-topic-menu-button-text: #1a1a1a;
+  --gcds-topic-menu-focus-background: #4c7ae6;
+  --gcds-topic-menu-focus-text: #1a1a1a;
+  --gcds-topic-menu-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-topic-menu-focus-outline: 0.25rem solid #4c7ae6;
+  --gcds-topic-menu-menuitem-expanded-background: #1a1a1a;
+  --gcds-topic-menu-menuitem-expanded-text: #f2f2f2;
+  --gcds-topic-menu-mobile-mostrequested-background: #4d4d4d;
+  --gcds-topic-menu-mobile-mostrequested-border: #737373;
+  --gcds-topic-menu-mobile-mostrequested-hover-text: #ffffff;
+  --gcds-topic-menu-mobile-themelist-border: #262626;
+  --gcds-topic-menu-mobile-topiclist-item-first-menuitem-border: #4d4d4d;
+  --gcds-topic-menu-mobile-topiclist-item-first-menuitem-text: #ffffff;
+  --gcds-topic-menu-mobile-topiclist-item-last-menuitem-hover-text: #ffffff;
+  --gcds-topic-menu-mobile-topiclist-item-last-menuitem-text: #adcaeb;
+  --gcds-topic-menu-mobile-topiclist-menuitem-border-block-end: #4d4d4d;
+  --gcds-topic-menu-mobile-topiclist-menuitem-hover-text: #4c7ae6;
+  --gcds-topic-menu-topiclist-background: #1a1a1a;
+  --gcds-topic-menu-topiclist-border: #4d4d4d;
+  --gcds-topic-menu-topiclist-menuitem-hover-text: #4c7ae6;
+  --gcds-topic-menu-topiclist-menuitem-popup-text: #ffffff;
+  --gcds-topic-menu-topiclist-menuitem-text: #adcaeb;
+  --gcds-topic-menu-topiclist-text: #ffffff;
+}

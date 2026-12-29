@@ -44,3 +44,11 @@
   --gcds-text-spacing-1250: 6.25rem;
   --gcds-text-weight-bold: 700;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-text-role-light: #1a1a1a;
+  --gcds-text-role-primary: #f2f2f2;
+  --gcds-text-role-secondary: #cccccc;
+}

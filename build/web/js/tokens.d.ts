@@ -2,6 +2,7 @@
  * Do not edit directly, this file was auto-generated.
  */
 
+/** Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme */
 export const GcdsColorBlack: string;
 export const GcdsColorBlue50: string;
 export const GcdsColorBlue100: string;
@@ -25,6 +26,7 @@ export const GcdsColorBlue900: string;
 export const GcdsColorBlueMuted: string;
 /** Focus and hover colour */
 export const GcdsColorBlueVivid: string;
+export const GcdsColorGrayscale0: string;
 export const GcdsColorGrayscale50: string;
 export const GcdsColorGrayscale100: string;
 export const GcdsColorGrayscale150: string;
@@ -43,6 +45,7 @@ export const GcdsColorGrayscale750: string;
 export const GcdsColorGrayscale800: string;
 export const GcdsColorGrayscale850: string;
 export const GcdsColorGrayscale900: string;
+export const GcdsColorGrayscale1000: string;
 export const GcdsColorGreen50: string;
 export const GcdsColorGreen100: string;
 export const GcdsColorGreen150: string;
@@ -97,6 +100,7 @@ export const GcdsColorRed750: string;
 export const GcdsColorRed800: string;
 export const GcdsColorRed850: string;
 export const GcdsColorRed900: string;
+/** Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme */
 export const GcdsColorWhite: string;
 export const GcdsColorYellow50: string;
 export const GcdsColorYellow100: string;
@@ -138,13 +142,19 @@ export const GcdsBorderDefault: string;
 export const GcdsActiveBackground: string;
 /** Global color: active text */
 export const GcdsActiveText: string;
-/** Global bg color: dark background */
+/** Deprecated since v1.9.0. Use bg-inverse instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release. */
 export const GcdsBgDark: string;
-/** Global bg color: light background */
+/** Global bg color: default page and surface background */
+export const GcdsBgDefault: string;
+/** Global bg color: inverse background, contrasts with default */
+export const GcdsBgInverse: string;
+/** Deprecated since v1.9.0. Use bg-subtle instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release. */
 export const GcdsBgLight: string;
 /** Global bg color: primary background */
 export const GcdsBgPrimary: string;
-/** Global bg color: white background */
+/** Global bg color: subtle background, slightly offset from default */
+export const GcdsBgSubtle: string;
+/** Deprecated since v1.9.0. Use bg-default instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release. */
 export const GcdsBgWhite: string;
 /** Global color: danger background */
 export const GcdsDangerBackground: string;
@@ -203,12 +213,16 @@ export const GcdsLinkFontRegularMobile: {
 export const GcdsLinkDecorationThickness: string;
 export const GcdsLinkHoverDecorationThickness: string;
 export const GcdsLinkUnderlineOffset: string;
-/** Global color: text light */
+/** Global color: text on inverse or primary backgrounds */
+export const GcdsTextInverse: string;
+/** Deprecated since v1.9.0. Use text-inverse instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release. */
 export const GcdsTextLight: string;
 /** Global color: text primary */
 export const GcdsTextPrimary: string;
 /** Global color: text secondary */
 export const GcdsTextSecondary: string;
+/** Global color: text on surfaces that stay dark in both themes */
+export const GcdsTextOnDark: string;
 export const GcdsTextCharacterLimit: string;
 export const GcdsTextRoleLight: string;
 export const GcdsTextRolePrimary: string;
@@ -601,6 +615,7 @@ export const GcdsAlertWarningBackground: string;
 export const GcdsAlertWarningIcon: string;
 export const GcdsAlertWarningText: string;
 export const GcdsBreadcrumbsItemArrowMargin: string;
+export const GcdsBreadcrumbsItemArrowColor: string;
 /** Mandatory elements alignment: sub-components of header use 16px font */
 export const GcdsBreadcrumbsItemFont: {
   fontFamily: string;

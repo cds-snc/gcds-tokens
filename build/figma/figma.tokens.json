@@ -3,7 +3,8 @@
     "color": {
       "black": {
         "value": "#000000",
-        "type": "color"
+        "type": "color",
+        "description": "Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme"
       },
       "blue": {
         "50": {
@@ -81,13 +82,19 @@
       },
       "blue-muted": {
         "value": "#26374a",
-        "type": "color"
+        "type": "color",
+        "description": "Primary colour"
       },
       "blue-vivid": {
         "value": "#1354ec",
-        "type": "color"
+        "type": "color",
+        "description": "Focus and hover colour"
       },
       "grayscale": {
+        "0": {
+          "value": "#ffffff",
+          "type": "color"
+        },
         "50": {
           "value": "#f2f2f2",
           "type": "color"
@@ -158,6 +165,10 @@
         },
         "900": {
           "value": "#1a1a1a",
+          "type": "color"
+        },
+        "1000": {
+          "value": "#000000",
           "type": "color"
         }
       },
@@ -385,7 +396,8 @@
       },
       "white": {
         "value": "#ffffff",
-        "type": "color"
+        "type": "color",
+        "description": "Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme"
       },
       "yellow": {
         "50": {
@@ -466,126 +478,168 @@
       "radius": {
         "sm": {
           "value": "0.125rem",
-          "type": "borderRadius"
+          "type": "borderRadius",
+          "description": "Global border: radius sm"
         },
         "md": {
           "value": "0.375rem",
-          "type": "borderRadius"
+          "type": "borderRadius",
+          "description": "Global border: radius md"
         },
         "lg": {
           "value": "3rem",
-          "type": "borderRadius"
+          "type": "borderRadius",
+          "description": "Global border: radius lg"
         },
         "xl": {
           "value": "100%",
-          "type": "borderRadius"
+          "type": "borderRadius",
+          "description": "Global border: radius xl"
         }
       },
       "width": {
         "sm": {
           "value": "0.0625rem",
-          "type": "borderWidth"
+          "type": "borderWidth",
+          "description": "Global border: width sm"
         },
         "md": {
           "value": "0.125rem",
-          "type": "borderWidth"
+          "type": "borderWidth",
+          "description": "Global border: width md"
         },
         "lg": {
           "value": "0.25rem",
-          "type": "borderWidth"
+          "type": "borderWidth",
+          "description": "Global border: width lg"
         },
         "xl": {
           "value": "0.375rem",
-          "type": "borderWidth"
+          "type": "borderWidth",
+          "description": "Global border: width xl"
         }
       },
       "default": {
         "value": "#8c8c8c",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: border default"
       }
     },
     "active": {
       "background": {
         "value": "#000000",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: active background"
       },
       "text": {
         "value": "#ffffff",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: active text"
       }
     },
     "bg": {
       "dark": {
         "value": "#333333",
-        "type": "color"
+        "type": "color",
+        "description": "Deprecated since v1.9.0. Use bg-inverse instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release."
+      },
+      "default": {
+        "value": "#ffffff",
+        "type": "color",
+        "description": "Global bg color: default page and surface background"
+      },
+      "inverse": {
+        "value": "#333333",
+        "type": "color",
+        "description": "Global bg color: inverse background, contrasts with default"
       },
       "light": {
         "value": "#f2f2f2",
-        "type": "color"
+        "type": "color",
+        "description": "Deprecated since v1.9.0. Use bg-subtle instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release."
       },
       "primary": {
         "value": "#26374a",
-        "type": "color"
+        "type": "color",
+        "description": "Global bg color: primary background"
+      },
+      "subtle": {
+        "value": "#f2f2f2",
+        "type": "color",
+        "description": "Global bg color: subtle background, slightly offset from default"
       },
       "white": {
         "value": "#ffffff",
-        "type": "color"
+        "type": "color",
+        "description": "Deprecated since v1.9.0. Use bg-default instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release."
       }
     },
     "danger": {
       "background": {
         "value": "#b3192e",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: danger background"
       },
       "border": {
         "value": "#b3192e",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: danger border"
       },
       "text": {
         "value": "#b3192e",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: danger text"
       }
     },
     "disabled": {
       "background": {
         "value": "#d9d9d9",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: disabled background"
       },
       "text": {
         "value": "#808080",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: disabled text"
       }
     },
     "focus": {
       "background": {
         "value": "#1354ec",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: focus background"
       },
       "border": {
         "value": "#1354ec",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: focus border"
       },
       "text": {
         "value": "#ffffff",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: focus text"
       }
     },
     "link": {
       "default": {
         "value": "#1f497a",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: link default"
       },
       "hover": {
         "value": "#1354ec",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: link hover"
       },
       "light": {
         "value": "#ffffff",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: link light"
       },
       "visited": {
         "value": "#4b248f",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: link visited"
       },
       "focus": {
         "background": {
@@ -677,17 +731,30 @@
       }
     },
     "text": {
+      "inverse": {
+        "value": "#ffffff",
+        "type": "color",
+        "description": "Global color: text on inverse or primary backgrounds"
+      },
       "light": {
         "value": "#ffffff",
-        "type": "color"
+        "type": "color",
+        "description": "Deprecated since v1.9.0. Use text-inverse instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release."
       },
       "primary": {
         "value": "#333333",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: text primary"
       },
       "secondary": {
         "value": "#595959",
-        "type": "color"
+        "type": "color",
+        "description": "Global color: text secondary"
+      },
+      "on-dark": {
+        "value": "#ffffff",
+        "type": "color",
+        "description": "Global color: text on surfaces that stay dark in both themes"
       },
       "characterLimit": {
         "value": "65ch",
@@ -1067,7 +1134,8 @@
     "outline": {
       "width": {
         "value": "0.25rem",
-        "type": "other"
+        "type": "other",
+        "description": "Global outline: width"
       }
     },
     "spacing": {
@@ -1198,16 +1266,20 @@
     },
     "base": {
       "rootFontSize": {
-        "value": 16
+        "value": 16,
+        "description": "Defines the root font size as 16px"
       },
       "fontSize": {
-        "value": 1.25
+        "value": 1.25,
+        "description": "Sets base font size to 20px"
       },
       "fontSizeMobile": {
-        "value": 1.125
+        "value": 1.125,
+        "description": "Sets base font size for smaller screens to 18px"
       },
       "lineHeight": {
-        "value": 1.6
+        "value": 1.6,
+        "description": "Sets base line height to 32px"
       },
       "scale": {
         "value": 1.1
@@ -1557,64 +1629,76 @@
         },
         "width": {
           "value": "0.375rem",
-          "type": "borderWidth"
+          "type": "borderWidth",
+          "description": "Deprecated since v1.6.0. The alert will no longer use a border. This token will be deleted in the next major release."
         }
       },
       "button": {
         "border": {
           "radius": {
             "value": "0.375rem",
-            "type": "borderRadius"
+            "type": "borderRadius",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           },
           "width": {
             "value": "0.125rem",
-            "type": "borderWidth"
+            "type": "borderWidth",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           }
         },
         "default": {
           "background": {
             "value": "#ffffff",
-            "type": "color"
+            "type": "color",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           },
           "text": {
             "value": "#333333",
-            "type": "color"
+            "type": "color",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           }
         },
         "focus": {
           "background": {
             "value": "#1354ec",
-            "type": "color"
+            "type": "color",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           },
           "text": {
             "value": "#ffffff",
-            "type": "color"
+            "type": "color",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           }
         },
         "icon": {
           "padding": {
             "value": "0.75rem",
-            "type": "spacing"
+            "type": "spacing",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           },
           "widthAndHeight": {
             "value": "1.125rem",
-            "type": "sizing"
+            "type": "sizing",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           }
         },
         "margin": {
           "value": "0 0 0 0.875rem",
-          "type": "spacing"
+          "type": "spacing",
+          "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
         },
         "mobile": {
           "margin": {
             "value": "0.875rem 0 0",
-            "type": "spacing"
+            "type": "spacing",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           }
         },
         "outline": {
           "width": {
             "value": "0.25rem",
-            "type": "other"
+            "type": "other",
+            "description": "Deprecated since v1.6.0. The alert will now use the gcds-button for all use cases. This token will be deleted in the next major release."
           }
         }
       },
@@ -1628,7 +1712,8 @@
                 "lineHeight": "140%",
                 "fontSize": "1.25rem"
               },
-              "type": "typography"
+              "type": "typography",
+              "description": "Deprecated since v1.6.0. The alert will use a desktop and mobile heading font with the new styling. This token will be deleted in the next major release."
             },
             "desktop": {
               "value": {
@@ -1652,7 +1737,8 @@
           "margin": {
             "-": {
               "value": "0 0 0.75rem",
-              "type": "spacing"
+              "type": "spacing",
+              "description": "Deprecated since v1.6.0. The alert will use a desktop and mobile heading margin with the new styling. This token will be deleted in the next major release."
             },
             "desktop": {
               "value": "0 0 0.875rem",
@@ -1666,14 +1752,16 @@
           "mobile": {
             "margin": {
               "value": "0 0 0.5rem",
-              "type": "spacing"
+              "type": "spacing",
+              "description": "Deprecated since v1.6.0. The alert will now use the same heading margin across all viewports. This token will be deleted in the next major release."
             }
           }
         },
         "margin": {
           "-": {
             "value": "0 0 1.125rem",
-            "type": "spacing"
+            "type": "spacing",
+            "description": "Deprecated since v1.6.0. The alert will use a desktop and mobile content margin with the new styling. This token will be deleted in the next major release."
           },
           "desktop": {
             "value": "0 0 1.25rem",
@@ -1705,7 +1793,8 @@
             "lineHeight": "160%",
             "fontSize": "1.25rem"
           },
-          "type": "typography"
+          "type": "typography",
+          "description": "Deprecated since v1.6.0. The alert will use a desktop and mobile font with the new styling. This token will be deleted in the next major release."
         },
         "desktop": {
           "value": {
@@ -1740,14 +1829,16 @@
         "mobile": {
           "margin": {
             "value": "0 0 0.875rem",
-            "type": "spacing"
+            "type": "spacing",
+            "description": "Deprecated since v1.6.0. The alert will now use the same icon margin across all viewports. This token will be deleted in the next major release."
           }
         }
       },
       "padding": {
         "-": {
           "value": "1rem",
-          "type": "spacing"
+          "type": "spacing",
+          "description": "Deprecated since v1.6.0. The alert will use a desktop and mobile padding with the new styling. This token will be deleted in the next major release."
         },
         "desktop": {
           "value": "1.25rem",
@@ -1825,6 +1916,10 @@
           "margin": {
             "value": "0 0.5rem 0 0",
             "type": "spacing"
+          },
+          "color": {
+            "value": "#26374a",
+            "type": "color"
           }
         },
         "font": {
@@ -1834,7 +1929,8 @@
             "lineHeight": "150%",
             "fontSize": "1rem"
           },
-          "type": "typography"
+          "type": "typography",
+          "description": "Mandatory elements alignment: sub-components of header use 16px font"
         },
         "margin": {
           "value": "0.5rem 0.25rem 0.5rem 0.125rem",
@@ -2071,7 +2167,8 @@
       },
       "boxShadow": {
         "value": "0 0.125rem 0.5rem 0.125rem #00000010",
-        "type": "other"
+        "type": "other",
+        "description": "Deprecated since v1.1.0. The card box-shadow has been removed and this token will be deleted in the next major release."
       },
       "color": {
         "value": "#333333",
@@ -2511,7 +2608,8 @@
           "lineHeight": "150%",
           "fontSize": "1rem"
         },
-        "type": "typography"
+        "type": "typography",
+        "description": "Mandatory elements alignment: sub-components of footer use 16px font"
       },
       "margin": {
         "value": "2.5rem 0 1rem",
@@ -3280,7 +3378,8 @@
       "contextual": {
         "background": {
           "value": "#33465c",
-          "type": "color"
+          "type": "color",
+          "description": "Footer background colour - Canada.ca style"
         },
         "text": {
           "value": "#ffffff",
@@ -3295,7 +3394,8 @@
             "lineHeight": "150%",
             "fontSize": "1rem"
           },
-          "type": "typography"
+          "type": "typography",
+          "description": "Mandatory elements alignment: sub-components of footer use 16px font."
         },
         "heading": {
           "value": {
@@ -3304,7 +3404,8 @@
             "lineHeight": "123%",
             "fontSize": "1.625rem"
           },
-          "type": "typography"
+          "type": "typography",
+          "description": "Mandatory elements alignment: size 26px"
         }
       },
       "gridGap": {
@@ -3369,15 +3470,18 @@
         "signature": {
           "width": {
             "value": "12.6rem",
-            "type": "sizing"
+            "type": "sizing",
+            "description": "Deprecated since v1.7.0. The footer will no longer set the size of the signature. This token will be deleted in the next major release."
           },
           "minWidth": {
             "value": "auto",
-            "type": "sizing"
+            "type": "sizing",
+            "description": "Deprecated since v1.7.0. The footer will no longer set the size of the signature. This token will be deleted in the next major release."
           },
           "maxHeight": {
             "value": "2.4375rem",
-            "type": "sizing"
+            "type": "sizing",
+            "description": "Deprecated since v1.7.0. The footer will no longer set the size of the signature. This token will be deleted in the next major release."
           },
           "margin": {
             "value": "0 0 0 auto",
@@ -3386,11 +3490,13 @@
           "sm": {
             "width": {
               "value": "6.25rem",
-              "type": "sizing"
+              "type": "sizing",
+              "description": "Deprecated since v1.7.0. The footer will no longer set the size of the signature. This token will be deleted in the next major release."
             },
             "maxHeight": {
               "value": "1.5rem",
-              "type": "sizing"
+              "type": "sizing",
+              "description": "Deprecated since v1.7.0. The footer will no longer set the size of the signature. This token will be deleted in the next major release."
             }
           }
         }
@@ -3569,7 +3675,8 @@
         "border": {
           "background": {
             "value": "#A62A1E",
-            "type": "color"
+            "type": "color",
+            "description": "Heading accent colour - Canada.ca style"
           },
           "height": {
             "value": "0.375rem",
@@ -4255,7 +4362,8 @@
             "lineHeight": "150%",
             "fontSize": "1rem"
           },
-          "type": "typography"
+          "type": "typography",
+          "description": "Mandatory elements alignment: sub-components of header use 16px font"
         },
         "mobile": {
           "value": {
@@ -4264,7 +4372,8 @@
             "lineHeight": "155%",
             "fontSize": "1.125rem"
           },
-          "type": "typography"
+          "type": "typography",
+          "description": "Mandatory elements alignment: size 18px "
         }
       },
       "padding": {
@@ -4340,7 +4449,8 @@
         "trigger": {
           "fontWeight": {
             "value": "600",
-            "type": "color"
+            "type": "color",
+            "description": "Deprecated since v1.2.0. The nav group trigger will now use a medium font weight for all use cases. This token will be deleted in the next major release."
           },
           "hover": {
             "background": {
@@ -4422,7 +4532,8 @@
           },
           "text": {
             "value": "#595959",
-            "type": "color"
+            "type": "color",
+            "description": "Deprecated since v1.2.0. The nav group trigger text will now use the --gcds-nav-group-trigger-text token for all use cases. This token will be deleted in the next major release."
           }
         }
       },
@@ -4619,7 +4730,8 @@
               "lineHeight": "150%",
               "fontSize": "1rem"
             },
-            "type": "typography"
+            "type": "typography",
+            "description": "Deprecated since v1.2.0. The nav link home font will now use the --gcds-nav-link-home-font token for all use cases. This token will be deleted in the next major release."
           },
           "padding": {
             "value": "1rem 0.125rem",
@@ -4636,7 +4748,8 @@
         },
         "text-primary": {
           "value": "#333333",
-          "type": "color"
+          "type": "color",
+          "description": "Deprecated since v1.2.0. The nav link home text will now use the --gcds-nav-link-home-text colour token for all use cases. This token will be deleted in the next major release."
         },
         "margin": {
           "value": "0",
@@ -5165,7 +5278,8 @@
           "lineHeight": "150%",
           "fontSize": "1rem"
         },
-        "type": "typography"
+        "type": "typography",
+        "description": "Mandatory elements alignment: sub-components of header use 16px font"
       },
       "margin": {
         "value": "0 0 0.125rem",
@@ -5315,7 +5429,8 @@
       "color": {
         "flag": {
           "value": "#eb2d37",
-          "type": "color"
+          "type": "color",
+          "description": "Signature flag colour - FIP red"
         },
         "text": {
           "value": "#000000",
@@ -6264,11 +6379,13 @@
         "expanded": {
           "background": {
             "value": "#444",
-            "type": "color"
+            "type": "color",
+            "description": "Colour mandated by policy"
           },
           "borderColor": {
             "value": "#444",
-            "type": "color"
+            "type": "color",
+            "description": "Colour mandated by policy"
           },
           "text": {
             "value": "#ffffff",
@@ -6286,7 +6403,8 @@
           },
           "text": {
             "value": "#284162",
-            "type": "color"
+            "type": "color",
+            "description": "Colour mandated by policy: link colour"
           }
         },
         "padding": {
@@ -6331,7 +6449,8 @@
           "lineHeight": "150%",
           "fontSize": "1rem"
         },
-        "type": "typography"
+        "type": "typography",
+        "description": "Mandatory elements alignment: sub-components of header use 16px font"
       },
       "maxWidth": {
         "value": "71.25rem",
@@ -6438,7 +6557,8 @@
                 },
                 "text": {
                   "value": "#284162",
-                  "type": "color"
+                  "type": "color",
+                  "description": "Colour mandated by policy: link colour"
                 }
               }
             }
@@ -6475,12 +6595,14 @@
       "themelist": {
         "background": {
           "value": "#444",
-          "type": "color"
+          "type": "color",
+          "description": "Colour mandated by policy"
         },
         "item": {
           "border": {
             "value": "#444",
-            "type": "color"
+            "type": "color",
+            "description": "Colour mandated by policy"
           }
         },
         "text": {
@@ -6572,7 +6694,8 @@
           },
           "text": {
             "value": "#284162",
-            "type": "color"
+            "type": "color",
+            "description": "Colour mandated by policy: link colour"
           }
         },
         "minHeight": {

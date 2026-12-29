@@ -30,3 +30,15 @@
   --gcds-card-title-margin: 0 0 0.625rem;
   --gcds-card-max-width: 34.125rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-card-background-color: #1a1a1a;
+  --gcds-card-color: #f2f2f2;
+  --gcds-card-focus-box-shadow: inset 0 0 0 0.125rem #4c7ae6;
+  --gcds-card-focus-link-color: #adcaeb;
+  --gcds-card-focus-outline: 0.25rem solid #4c7ae6;
+  --gcds-card-hover-background-color: #262626;
+  --gcds-card-badge-background-color: #70a2db;
+}

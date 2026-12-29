@@ -6,7 +6,8 @@ const files = glob.sync('tokens/**')
   .map(filePath => {
     const fileName = filePath.replace('tokens/', '').replace('.json', '');
 
-    return (filePath.endsWith('tokens.json') || filePath.endsWith('tokens.js')) ? '' : fileName;
+    // Skip these files, their folder already gets an output file
+    return /\/(tokens\.js(on)?|theme-(light|dark)\.json)$/.test(filePath) ? '' : fileName;
   })
   .filter(Boolean);
 
@@ -17,7 +18,7 @@ const traverseObj = obj => {
     return {
       value: obj.value,
       type: obj.type,
-      description: obj.description,
+      description: obj.description ?? obj.comment,
     };
   } else if (typeof obj === 'object') {
     // check if the current node holds an object
@@ -96,7 +97,8 @@ const createJsonFileConfig = (destination) => ({
 export default {
   source: [
     // Load tokens in correct order: base -> global -> components
-    'tokens/base/**/*.@(js|json)',
+    // Load all base tokens except theme-dark.json, which config.dark.js handles
+    'tokens/base/**/!(theme-dark).@(js|json)',
     'tokens/global/**/*.@(js|json)',
     'tokens/components/**/*.@(js|json)',
   ],

@@ -15,3 +15,10 @@
   --gcds-date-input-label-font-mobile: 500 1.125rem/155% 'Noto Sans', sans-serif;
   --gcds-date-input-margin: 0.75rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-date-input-danger-border: #e96375;
+  --gcds-date-input-fieldset-text: #f2f2f2;
+}

@@ -16,3 +16,9 @@
   --gcds-fieldset-legend-size-h6-desktop: 700 1.375rem/145% 'Lato', sans-serif;
   --gcds-fieldset-legend-size-h6-mobile: 700 1.25rem/140% 'Lato', sans-serif;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-fieldset-default-text: #f2f2f2;
+}

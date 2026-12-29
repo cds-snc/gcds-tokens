@@ -1,7 +1,7 @@
 
 // Do not edit directly, this file was auto-generated.
 
-$gcds-color-black: #000000;
+$gcds-color-black: #000000; // Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme
 $gcds-color-blue-50: #ebf2fa;
 $gcds-color-blue-100: #d6e4f5;
 $gcds-color-blue-150: #c2d7f0;
@@ -22,6 +22,7 @@ $gcds-color-blue-850: #0f253d;
 $gcds-color-blue-900: #0a1829;
 $gcds-color-blue-muted: #26374a; // Primary colour
 $gcds-color-blue-vivid: #1354ec; // Focus and hover colour
+$gcds-color-grayscale-0: #ffffff;
 $gcds-color-grayscale-50: #f2f2f2;
 $gcds-color-grayscale-100: #e6e6e6;
 $gcds-color-grayscale-150: #d9d9d9;
@@ -40,6 +41,7 @@ $gcds-color-grayscale-750: #404040;
 $gcds-color-grayscale-800: #333333;
 $gcds-color-grayscale-850: #262626;
 $gcds-color-grayscale-900: #1a1a1a;
+$gcds-color-grayscale-1000: #000000;
 $gcds-color-green-50: #ebfaf0;
 $gcds-color-green-100: #d6f5e1;
 $gcds-color-green-150: #c2f0d3;
@@ -94,7 +96,7 @@ $gcds-color-red-750: #70101d;
 $gcds-color-red-800: #590d17;
 $gcds-color-red-850: #430a11;
 $gcds-color-red-900: #2d060b;
-$gcds-color-white: #ffffff;
+$gcds-color-white: #ffffff; // Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme
 $gcds-color-yellow-50: #fef7e7;
 $gcds-color-yellow-100: #fcefcf;
 $gcds-color-yellow-150: #fbe7b6;

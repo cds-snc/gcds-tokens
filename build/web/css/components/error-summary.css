@@ -14,3 +14,11 @@
   --gcds-error-summary-mobile-padding: 1.125rem;
   --gcds-error-summary-padding: 2.5rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-error-summary-border-color: #e96375;
+  --gcds-error-summary-link-color: #e96375;
+  --gcds-error-summary-text: #f2f2f2;
+}

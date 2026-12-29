@@ -86,3 +86,33 @@
   --gcds-table-select-padding: 0.25rem 3.75rem 0.25rem 0.25rem;
   --gcds-table-text: #333333;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-table-active-sorting-border-color: #666666;
+  --gcds-table-empty-background: #262626;
+  --gcds-table-focus-background: #4c7ae6;
+  --gcds-table-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-table-filters-border-color: #4d4d4d;
+  --gcds-table-filters-count-background: #143152;
+  --gcds-table-filters-count-text: #a0c4ee;
+  --gcds-table-header-cell-border-color: #f6f6f6;
+  --gcds-table-header-cell-focus-background: #4c7ae6;
+  --gcds-table-header-cell-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-table-header-cell-focus-text: #1a1a1a;
+  --gcds-table-header-cell-hover-background: #0a1829;
+  --gcds-table-header-cell-text: #f9f9f9;
+  --gcds-table-label-mobile: #cccccc;
+  --gcds-table-modal-background: #1a1a1a;
+  --gcds-table-outer-border-color: #4d4d4d;
+  --gcds-table-page-info-border-color: #666666;
+  --gcds-table-pill-background: #333333;
+  --gcds-table-pill-focus-background: #4c7ae6;
+  --gcds-table-pill-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-table-pill-focus-text: #1a1a1a;
+  --gcds-table-pill-hover-background: #0a1829;
+  --gcds-table-pill-hover-text: #a0c4ee;
+  --gcds-table-pill-text: #cccccc;
+  --gcds-table-text: #f2f2f2;
+}

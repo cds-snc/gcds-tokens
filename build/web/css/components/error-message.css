@@ -5,3 +5,9 @@
 :root {
   --gcds-error-message-text-color: #b3192e;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-error-message-text-color: #e96375;
+}

@@ -19,3 +19,14 @@
   --gcds-search-padding: 0.375rem 0 0.375rem 0.75rem;
   --gcds-search-placeholder: #666666;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-search-border-color: #4d4d4d;
+  --gcds-search-default-background: #1a1a1a;
+  --gcds-search-default-text: #f2f2f2;
+  --gcds-search-focus-border-color: #4c7ae6;
+  --gcds-search-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-search-placeholder: #b3b3b3;
+}

@@ -51,3 +51,25 @@
   --gcds-alert-warning-icon: #795706;
   --gcds-alert-warning-text: #333333;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-alert-button-default-background: #1a1a1a;
+  --gcds-alert-button-default-text: #f2f2f2;
+  --gcds-alert-button-focus-background: #4c7ae6;
+  --gcds-alert-button-focus-text: #1a1a1a;
+  --gcds-alert-text: #f2f2f2;
+  --gcds-alert-danger-background: #430a11;
+  --gcds-alert-danger-icon: #e96375;
+  --gcds-alert-danger-text: #f2f2f2;
+  --gcds-alert-info-background: #143152;
+  --gcds-alert-info-icon: #70a2db;
+  --gcds-alert-info-text: #f2f2f2;
+  --gcds-alert-success-background: #0f3d20;
+  --gcds-alert-success-icon: #99e6b5;
+  --gcds-alert-success-text: #f2f2f2;
+  --gcds-alert-warning-background: #493404;
+  --gcds-alert-warning-icon: #fade9e;
+  --gcds-alert-warning-text: #f2f2f2;
+}

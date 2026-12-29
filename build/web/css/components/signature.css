@@ -15,3 +15,11 @@
   --gcds-signature-wordmark-width: 9.46rem;
   --gcds-signature-wordmark-width-desktop: 12.6rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-signature-color-flag: #ee444d;
+  --gcds-signature-color-text: #ffffff;
+  --gcds-signature-white-default: #1a1a1a;
+}

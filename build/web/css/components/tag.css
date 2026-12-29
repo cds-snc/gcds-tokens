@@ -56,3 +56,32 @@
   --gcds-tag-tooltip-padding: 0.125rem 0.625rem;
   --gcds-tag-tooltip-text: #ffffff;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-tag-blue-background: #143152;
+  --gcds-tag-blue-text: #ebf2fa;
+  --gcds-tag-blue-dot: #2962a3;
+  --gcds-tag-gray-background: #333333;
+  --gcds-tag-gray-text: #f6f6f6;
+  --gcds-tag-gray-dot: #737373;
+  --gcds-tag-green-background: #0f3d20;
+  --gcds-tag-green-text: #ebfaf0;
+  --gcds-tag-green-dot: #29a356;
+  --gcds-tag-purple-background: #200f3d;
+  --gcds-tag-purple-text: #f0ebfa;
+  --gcds-tag-purple-dot: #5629a3;
+  --gcds-tag-red-background: #430a11;
+  --gcds-tag-red-text: #fce9eb;
+  --gcds-tag-red-dot: #b3192e;
+  --gcds-tag-yellow-background: #493404;
+  --gcds-tag-yellow-text: #fef7e7;
+  --gcds-tag-yellow-dot: #c28b0a;
+  --gcds-tag-focus-background: #4c7ae6;
+  --gcds-tag-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-tag-focus-dot: #1a1a1a;
+  --gcds-tag-focus-text: #1a1a1a;
+  --gcds-tag-tooltip-background: #f2f2f2;
+  --gcds-tag-tooltip-text: #1a1a1a;
+}

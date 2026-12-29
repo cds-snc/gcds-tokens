@@ -12,3 +12,9 @@
   --gcds-header-menu-top-nav-mobile-trigger-margin: 1rem;
   --gcds-header-skiptonav-top: 0.75rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-header-brand-border-color: #4d4d4d;
+}

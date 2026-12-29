@@ -35,3 +35,16 @@
   --gcds-checkbox-max-width: 46.5rem;
   --gcds-checkbox-padding: 0.5rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-checkbox-danger-border: #e96375;
+  --gcds-checkbox-default-background: #1a1a1a;
+  --gcds-checkbox-default-text: #f2f2f2;
+  --gcds-checkbox-disabled-background: #4d4d4d;
+  --gcds-checkbox-disabled-text: #999999;
+  --gcds-checkbox-focus-background: #1a1a1a;
+  --gcds-checkbox-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-checkbox-focus-color: #4c7ae6;
+}
