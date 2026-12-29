@@ -52,3 +52,13 @@
   --gcds-text-role-primary: #f2f2f2;
   --gcds-text-role-secondary: #cccccc;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-text-role-light: #1a1a1a;
+    --gcds-text-role-primary: #f2f2f2;
+    --gcds-text-role-secondary: #cccccc;
+  }
+}

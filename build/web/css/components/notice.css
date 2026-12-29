@@ -33,3 +33,15 @@
   --gcds-notice-success-text: #47d17a;
   --gcds-notice-warning-text: #f7ce6e;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-notice-danger-text: #e96375;
+    --gcds-notice-info-text: #70a2db;
+    --gcds-notice-text: #f2f2f2;
+    --gcds-notice-success-text: #47d17a;
+    --gcds-notice-warning-text: #f7ce6e;
+  }
+}

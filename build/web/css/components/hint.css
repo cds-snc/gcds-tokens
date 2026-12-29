@@ -12,3 +12,11 @@
   color-scheme: dark;
   --gcds-hint-text: #cccccc;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-hint-text: #cccccc;
+  }
+}

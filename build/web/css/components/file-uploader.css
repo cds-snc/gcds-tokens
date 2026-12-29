@@ -55,3 +55,24 @@
   --gcds-file-uploader-active-button-background: #ffffff;
   --gcds-file-uploader-active-button-text: #1a1a1a;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-file-uploader-button-background: #1a1a1a;
+    --gcds-file-uploader-button-text: #a0c4ee;
+    --gcds-file-uploader-default-text: #f2f2f2;
+    --gcds-file-uploader-disabled-background: #4d4d4d;
+    --gcds-file-uploader-disabled-text: #999999;
+    --gcds-file-uploader-file-button-default-text: #e96375;
+    --gcds-file-uploader-file-button-hover-text: #ef8f9c;
+    --gcds-file-uploader-file-danger-border-color: #e96375;
+    --gcds-file-uploader-file-focus-border-color: #4c7ae6;
+    --gcds-file-uploader-focus-button-background: #4c7ae6;
+    --gcds-file-uploader-focus-button-text: #1a1a1a;
+    --gcds-file-uploader-hover-button-background: #143152;
+    --gcds-file-uploader-active-button-background: #ffffff;
+    --gcds-file-uploader-active-button-text: #1a1a1a;
+  }
+}

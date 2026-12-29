@@ -25,3 +25,13 @@
   --gcds-link-focus-text: #1a1a1a;
   --gcds-link-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-link-focus-background: #4c7ae6;
+    --gcds-link-focus-text: #1a1a1a;
+    --gcds-link-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  }
+}

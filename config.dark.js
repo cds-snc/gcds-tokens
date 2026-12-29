@@ -10,11 +10,11 @@ import lightConfig from './config.js';
  * add a `valueDark` next to its `value`.
  *
  * Runs after config.js and rewrites its CSS files with the dark values added, so
- * every file supports both themes and no extra import is needed.
+ * every file supports both themes and no extra import is needed. Sites opt in with
+ * `data-gcds-theme="dark"`, or `"auto"` to follow the user's system setting.
  */
 const LIGHT_BASE_COLORS = 'tokens/base/color/theme-light.json';
 const DARK_BASE_COLORS = 'tokens/base/color/theme-dark.json';
-const DARK_SELECTOR = "[data-gcds-theme='dark']";
 
 const { transforms, prefix, files } = lightConfig.platforms.css;
 
@@ -83,12 +83,22 @@ const isDarkOverride = token =>
   token.value !== lightTokens.get(token.name)?.value;
 
 // `:root` raises specificity so dark wins regardless of stylesheet order
-const formatDark = ({ allTokens: tokens }) =>
+const formatBlock = (theme, tokens) =>
   [
-    `:root${DARK_SELECTOR},`,
-    `${DARK_SELECTOR} {`,
+    `:root[data-gcds-theme='${theme}'],`,
+    `[data-gcds-theme='${theme}'] {`,
     '  color-scheme: dark;',
     ...tokens.map(token => `  --${token.name}: ${token.value};`),
+    '}',
+  ].join('\n');
+
+// `dark` is always dark, `auto` is only dark when the user's system is
+const formatDark = ({ allTokens: tokens }) =>
+  [
+    formatBlock('dark', tokens),
+    '',
+    '@media (prefers-color-scheme: dark) {',
+    formatBlock('auto', tokens).replace(/^/gm, '  '),
     '}',
     '',
   ].join('\n');

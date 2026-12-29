@@ -11,3 +11,11 @@
   color-scheme: dark;
   --gcds-error-message-text-color: #e96375;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-error-message-text-color: #e96375;
+  }
+}

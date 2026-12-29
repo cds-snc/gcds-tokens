@@ -36,3 +36,13 @@
   --gcds-footer-main-background: #1a2532;
   --gcds-footer-sub-background: #262626;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-footer-contextual-background: #243242;
+    --gcds-footer-main-background: #1a2532;
+    --gcds-footer-sub-background: #262626;
+  }
+}

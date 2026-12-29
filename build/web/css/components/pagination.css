@@ -41,3 +41,18 @@
   --gcds-pagination-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
   --gcds-pagination-focus-text: #1a1a1a;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-pagination-active-text: #1a1a1a;
+    --gcds-pagination-active-background: #a0c4ee;
+    --gcds-pagination-default-text: #adcaeb;
+    --gcds-pagination-hover-background: #143152;
+    --gcds-pagination-hover-text: #4c7ae6;
+    --gcds-pagination-focus-background: #4c7ae6;
+    --gcds-pagination-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+    --gcds-pagination-focus-text: #1a1a1a;
+  }
+}

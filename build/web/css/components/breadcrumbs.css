@@ -16,3 +16,11 @@
   color-scheme: dark;
   --gcds-breadcrumbs-item-arrow-color: #a0c4ee;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-breadcrumbs-item-arrow-color: #a0c4ee;
+  }
+}

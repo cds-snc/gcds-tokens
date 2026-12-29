@@ -23,3 +23,13 @@
   --gcds-signature-color-text: #ffffff;
   --gcds-signature-white-default: #1a1a1a;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-signature-color-flag: #ee444d;
+    --gcds-signature-color-text: #ffffff;
+    --gcds-signature-white-default: #1a1a1a;
+  }
+}

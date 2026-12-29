@@ -22,3 +22,13 @@
   --gcds-error-summary-link-color: #e96375;
   --gcds-error-summary-text: #f2f2f2;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-error-summary-border-color: #e96375;
+    --gcds-error-summary-link-color: #e96375;
+    --gcds-error-summary-text: #f2f2f2;
+  }
+}

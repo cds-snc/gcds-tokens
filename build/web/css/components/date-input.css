@@ -22,3 +22,12 @@
   --gcds-date-input-danger-border: #e96375;
   --gcds-date-input-fieldset-text: #f2f2f2;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-date-input-danger-border: #e96375;
+    --gcds-date-input-fieldset-text: #f2f2f2;
+  }
+}
