@@ -19,3 +19,29 @@
   --gcds-textarea-outline-width: 0.25rem;
   --gcds-textarea-padding: 0.5rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-textarea-danger-border: #e96375;
+  --gcds-textarea-default-background: #1a1a1a;
+  --gcds-textarea-default-text: #f2f2f2;
+  --gcds-textarea-disabled-background: #4d4d4d;
+  --gcds-textarea-disabled-text: #999999;
+  --gcds-textarea-focus-border: #4c7ae6;
+  --gcds-textarea-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-textarea-danger-border: #e96375;
+    --gcds-textarea-default-background: #1a1a1a;
+    --gcds-textarea-default-text: #f2f2f2;
+    --gcds-textarea-disabled-background: #4d4d4d;
+    --gcds-textarea-disabled-text: #999999;
+    --gcds-textarea-focus-border: #4c7ae6;
+    --gcds-textarea-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  }
+}

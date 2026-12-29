@@ -37,3 +37,47 @@
   --gcds-button-start-padding: 0.75rem 2rem;
   --gcds-button-width: fit-content;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-button-danger-default-background: #e96375;
+  --gcds-button-danger-default-text: #1a1a1a;
+  --gcds-button-danger-hover-background: #ef8f9c;
+  --gcds-button-primary-default-background: #a0c4ee;
+  --gcds-button-primary-default-text: #1a1a1a;
+  --gcds-button-primary-hover-background: #70a2db;
+  --gcds-button-secondary-default-text: #a0c4ee;
+  --gcds-button-secondary-hover-background: #143152;
+  --gcds-button-shared-active-background: #ffffff;
+  --gcds-button-shared-active-text: #1a1a1a;
+  --gcds-button-shared-focus-background: #4c7ae6;
+  --gcds-button-shared-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-button-shared-focus-text: #1a1a1a;
+  --gcds-button-start-default-background: #47d17a;
+  --gcds-button-start-default-text: #1a1a1a;
+  --gcds-button-start-hover-background: #d6f5e1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-button-danger-default-background: #e96375;
+    --gcds-button-danger-default-text: #1a1a1a;
+    --gcds-button-danger-hover-background: #ef8f9c;
+    --gcds-button-primary-default-background: #a0c4ee;
+    --gcds-button-primary-default-text: #1a1a1a;
+    --gcds-button-primary-hover-background: #70a2db;
+    --gcds-button-secondary-default-text: #a0c4ee;
+    --gcds-button-secondary-hover-background: #143152;
+    --gcds-button-shared-active-background: #ffffff;
+    --gcds-button-shared-active-text: #1a1a1a;
+    --gcds-button-shared-focus-background: #4c7ae6;
+    --gcds-button-shared-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+    --gcds-button-shared-focus-text: #1a1a1a;
+    --gcds-button-start-default-background: #47d17a;
+    --gcds-button-start-default-text: #1a1a1a;
+    --gcds-button-start-hover-background: #d6f5e1;
+  }
+}

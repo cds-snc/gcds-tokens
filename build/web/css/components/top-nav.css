@@ -9,3 +9,17 @@
   --gcds-top-nav-width-full: 100%;
   --gcds-top-nav-width-constrained: 90%;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-top-nav-border-color: #4d4d4d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-top-nav-border-color: #4d4d4d;
+  }
+}

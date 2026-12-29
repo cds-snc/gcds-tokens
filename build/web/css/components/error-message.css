@@ -5,3 +5,17 @@
 :root {
   --gcds-error-message-text-color: #b3192e;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-error-message-text-color: #e96375;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-error-message-text-color: #e96375;
+  }
+}

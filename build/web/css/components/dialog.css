@@ -43,3 +43,37 @@
   --gcds-dialog-width-md: 48rem;
   --gcds-dialog-width-lg: 62rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-dialog-background-color: #1a1a1a;
+  --gcds-dialog-close-active-background: #ffffff;
+  --gcds-dialog-close-active-text: #1a1a1a;
+  --gcds-dialog-close-focus-background: #4c7ae6;
+  --gcds-dialog-close-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-dialog-close-focus-outline: 0.25rem solid #4c7ae6;
+  --gcds-dialog-close-focus-text: #1a1a1a;
+  --gcds-dialog-close-hover-background: #143152;
+  --gcds-dialog-close-hover-text: #a0c4ee;
+  --gcds-dialog-close-text: #f2f2f2;
+  --gcds-dialog-text: #f2f2f2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-dialog-background-color: #1a1a1a;
+    --gcds-dialog-close-active-background: #ffffff;
+    --gcds-dialog-close-active-text: #1a1a1a;
+    --gcds-dialog-close-focus-background: #4c7ae6;
+    --gcds-dialog-close-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+    --gcds-dialog-close-focus-outline: 0.25rem solid #4c7ae6;
+    --gcds-dialog-close-focus-text: #1a1a1a;
+    --gcds-dialog-close-hover-background: #143152;
+    --gcds-dialog-close-hover-text: #a0c4ee;
+    --gcds-dialog-close-text: #f2f2f2;
+    --gcds-dialog-text: #f2f2f2;
+  }
+}

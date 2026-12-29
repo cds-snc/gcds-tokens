@@ -9,3 +9,17 @@
   --gcds-side-nav-heading-padding: 0.625rem;
   --gcds-side-nav-max-width: 20rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-side-nav-heading-color: #f2f2f2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-side-nav-heading-color: #f2f2f2;
+  }
+}

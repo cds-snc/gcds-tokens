@@ -35,3 +35,33 @@
   --gcds-radio-max-width: 46.5rem;
   --gcds-radio-padding: 0.5rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-radio-danger-border: #e96375;
+  --gcds-radio-default-background: #1a1a1a;
+  --gcds-radio-default-text: #f2f2f2;
+  --gcds-radio-disabled-background: #4d4d4d;
+  --gcds-radio-disabled-border: #808080;
+  --gcds-radio-disabled-text: #999999;
+  --gcds-radio-focus-background: #1a1a1a;
+  --gcds-radio-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-radio-focus-color: #4c7ae6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-radio-danger-border: #e96375;
+    --gcds-radio-default-background: #1a1a1a;
+    --gcds-radio-default-text: #f2f2f2;
+    --gcds-radio-disabled-background: #4d4d4d;
+    --gcds-radio-disabled-border: #808080;
+    --gcds-radio-disabled-text: #999999;
+    --gcds-radio-focus-background: #1a1a1a;
+    --gcds-radio-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+    --gcds-radio-focus-color: #4c7ae6;
+  }
+}

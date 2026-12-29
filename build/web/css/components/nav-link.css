@@ -35,3 +35,43 @@
   --gcds-nav-link-top-nav-text-primary: #333333; /** Deprecated since v1.2.0. The nav link home text will now use the --gcds-nav-link-home-text colour token for all use cases. This token will be deleted in the next major release. */
   --gcds-nav-link-top-nav-margin: 0;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-nav-link-active-border-color: #a0c4ee;
+  --gcds-nav-link-active-text: #a0c4ee;
+  --gcds-nav-link-active-background: #143152;
+  --gcds-nav-link-default-text: #adcaeb;
+  --gcds-nav-link-focus-background: #4c7ae6;
+  --gcds-nav-link-focus-text: #1a1a1a;
+  --gcds-nav-link-focus-outline: 0.25rem solid #4c7ae6;
+  --gcds-nav-link-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+  --gcds-nav-link-home-text: #f2f2f2;
+  --gcds-nav-link-hover-text: #4c7ae6;
+  --gcds-nav-link-side-nav-hover-background: #262626;
+  --gcds-nav-link-top-nav-hover-background: #4d4d4d;
+  --gcds-nav-link-top-nav-text: #cccccc;
+  --gcds-nav-link-top-nav-text-primary: #f2f2f2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-nav-link-active-border-color: #a0c4ee;
+    --gcds-nav-link-active-text: #a0c4ee;
+    --gcds-nav-link-active-background: #143152;
+    --gcds-nav-link-default-text: #adcaeb;
+    --gcds-nav-link-focus-background: #4c7ae6;
+    --gcds-nav-link-focus-text: #1a1a1a;
+    --gcds-nav-link-focus-outline: 0.25rem solid #4c7ae6;
+    --gcds-nav-link-focus-box-shadow: 0 0 0 0.125rem #1a1a1a;
+    --gcds-nav-link-home-text: #f2f2f2;
+    --gcds-nav-link-hover-text: #4c7ae6;
+    --gcds-nav-link-side-nav-hover-background: #262626;
+    --gcds-nav-link-top-nav-hover-background: #4d4d4d;
+    --gcds-nav-link-top-nav-text: #cccccc;
+    --gcds-nav-link-top-nav-text-primary: #f2f2f2;
+  }
+}

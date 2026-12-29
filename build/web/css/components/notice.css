@@ -23,3 +23,25 @@
   --gcds-notice-success-text: #196636;
   --gcds-notice-warning-text: #c28b0a;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-notice-danger-text: #e96375;
+  --gcds-notice-info-text: #70a2db;
+  --gcds-notice-text: #f2f2f2;
+  --gcds-notice-success-text: #47d17a;
+  --gcds-notice-warning-text: #f7ce6e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-notice-danger-text: #e96375;
+    --gcds-notice-info-text: #70a2db;
+    --gcds-notice-text: #f2f2f2;
+    --gcds-notice-success-text: #47d17a;
+    --gcds-notice-warning-text: #f7ce6e;
+  }
+}

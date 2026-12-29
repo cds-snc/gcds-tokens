@@ -61,3 +61,25 @@
   --gcds-heading-spacing-1200: 6rem;
   --gcds-heading-spacing-1250: 6.25rem;
 }
+
+:root[data-gcds-theme='dark'],
+[data-gcds-theme='dark'] {
+  color-scheme: dark;
+  --gcds-heading-default-text: #f2f2f2;
+  --gcds-heading-h1-border-background: #df5e53;
+  --gcds-heading-role-light: #1a1a1a;
+  --gcds-heading-role-primary: #f2f2f2;
+  --gcds-heading-role-secondary: #cccccc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-gcds-theme='auto'],
+  [data-gcds-theme='auto'] {
+    color-scheme: dark;
+    --gcds-heading-default-text: #f2f2f2;
+    --gcds-heading-h1-border-background: #df5e53;
+    --gcds-heading-role-light: #1a1a1a;
+    --gcds-heading-role-primary: #f2f2f2;
+    --gcds-heading-role-secondary: #cccccc;
+  }
+}

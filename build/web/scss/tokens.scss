@@ -1,7 +1,7 @@
 
 // Do not edit directly, this file was auto-generated.
 
-$gcds-color-black: #000000;
+$gcds-color-black: #000000; // Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme
 $gcds-color-blue-50: #ebf2fa;
 $gcds-color-blue-100: #d6e4f5;
 $gcds-color-blue-150: #c2d7f0;
@@ -22,6 +22,7 @@ $gcds-color-blue-850: #0f253d;
 $gcds-color-blue-900: #0a1829;
 $gcds-color-blue-muted: #26374a; // Primary colour
 $gcds-color-blue-vivid: #1354ec; // Focus and hover colour
+$gcds-color-grayscale-0: #ffffff;
 $gcds-color-grayscale-50: #f2f2f2;
 $gcds-color-grayscale-100: #e6e6e6;
 $gcds-color-grayscale-150: #d9d9d9;
@@ -40,6 +41,7 @@ $gcds-color-grayscale-750: #404040;
 $gcds-color-grayscale-800: #333333;
 $gcds-color-grayscale-850: #262626;
 $gcds-color-grayscale-900: #1a1a1a;
+$gcds-color-grayscale-1000: #000000;
 $gcds-color-green-50: #ebfaf0;
 $gcds-color-green-100: #d6f5e1;
 $gcds-color-green-150: #c2f0d3;
@@ -94,7 +96,7 @@ $gcds-color-red-750: #70101d;
 $gcds-color-red-800: #590d17;
 $gcds-color-red-850: #430a11;
 $gcds-color-red-900: #2d060b;
-$gcds-color-white: #ffffff;
+$gcds-color-white: #ffffff; // Same in light and dark. Use grayscale 0 and 1000 for colours that follow the theme
 $gcds-color-yellow-50: #fef7e7;
 $gcds-color-yellow-100: #fcefcf;
 $gcds-color-yellow-150: #fbe7b6;
@@ -124,10 +126,13 @@ $gcds-border-width-xl: 0.375rem; // Global border: width xl
 $gcds-border-default: #8c8c8c; // Global color: border default
 $gcds-active-background: #000000; // Global color: active background
 $gcds-active-text: #ffffff; // Global color: active text
-$gcds-bg-dark: #333333; // Global bg color: dark background
-$gcds-bg-light: #f2f2f2; // Global bg color: light background
+$gcds-bg-dark: #333333; // Deprecated since v1.9.0. Use bg-inverse instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release.
+$gcds-bg-default: #ffffff; // Global bg color: default page and surface background
+$gcds-bg-inverse: #333333; // Global bg color: inverse background, contrasts with default
+$gcds-bg-light: #f2f2f2; // Deprecated since v1.9.0. Use bg-subtle instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release.
 $gcds-bg-primary: #26374a; // Global bg color: primary background
-$gcds-bg-white: #ffffff; // Global bg color: white background
+$gcds-bg-subtle: #f2f2f2; // Global bg color: subtle background, slightly offset from default
+$gcds-bg-white: #ffffff; // Deprecated since v1.9.0. Use bg-default instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release.
 $gcds-danger-background: #b3192e; // Global color: danger background
 $gcds-danger-border: #b3192e; // Global color: danger border
 $gcds-danger-text: #b3192e; // Global color: danger text
@@ -153,9 +158,11 @@ $gcds-link-font-regular-mobile: 400 1.125rem/155% 'Noto Sans', sans-serif;
 $gcds-link-decoration-thickness: 0.0625rem;
 $gcds-link-hover-decoration-thickness: 0.125rem;
 $gcds-link-underline-offset: 0.05em;
-$gcds-text-light: #ffffff; // Global color: text light
+$gcds-text-inverse: #ffffff; // Global color: text on inverse or primary backgrounds
+$gcds-text-light: #ffffff; // Deprecated since v1.9.0. Use text-inverse instead, the name no longer describes the colour in the dark theme. This token will be deleted in the next major release.
 $gcds-text-primary: #333333; // Global color: text primary
 $gcds-text-secondary: #595959; // Global color: text secondary
+$gcds-text-on-dark: #ffffff; // Global color: text on surfaces that stay dark in both themes
 $gcds-text-character-limit: 65ch;
 $gcds-text-role-light: #ffffff;
 $gcds-text-role-primary: #333333;
@@ -384,6 +391,7 @@ $gcds-alert-warning-background: #fcefcf;
 $gcds-alert-warning-icon: #795706;
 $gcds-alert-warning-text: #333333;
 $gcds-breadcrumbs-item-arrow-margin: 0 0.5rem 0 0;
+$gcds-breadcrumbs-item-arrow-color: #26374a;
 $gcds-breadcrumbs-item-font: 400 1rem/150% 'Noto Sans', sans-serif; // Mandatory elements alignment: sub-components of header use 16px font
 $gcds-breadcrumbs-item-margin: 0.5rem 0.25rem 0.5rem 0.125rem;
 $gcds-breadcrumbs-margin: 0 0 0 -0.125rem;
